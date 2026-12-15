@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.0.5 - 2026-12-15
+
++ [Changed] Model billing is now priced in USD, so model prices and usage costs are all shown in USD; coins use a fixed 100:1 rate against USD and are only used for top-ups and deductions.
++ [Changed] Improved how prices and costs are displayed: decimal places are chosen automatically by magnitude so rounding never makes the shown price differ from what is actually charged, and models not yet migrated to the new price spec show "—".
++ [Changed] Fixed several known bugs.
+
 ## v1.0.0 - 2026-11-09
 
 + [Added] Real-time character chat with streaming responses, with switchable *roleplay* and *story narration* modes.

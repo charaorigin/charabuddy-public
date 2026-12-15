@@ -1,103 +1,103 @@
 {
   "app_name": "CharaBuddy",
   "versions": {
-    "1.0.0": {
-      "release_time": "2026-12-09T02:46:26Z",
+    "1.0.5": {
+      "release_time": "2026-12-15T10:37:59Z",
       "downloads": [
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "linux",
           "arch": "amd64",
-          "filename": "CharaBuddy-1.0.0-linux-amd64",
-          "size": 44959264,
-          "checksum": "3dc8ff5010bc4ea66db752162d2de3517a2daca6374e76966521c096c128306e",
-          "time": "2026-12-09T02:39:53Z",
+          "filename": "CharaBuddy-1.0.5-linux-amd64",
+          "size": 44971552,
+          "checksum": "d8862b4bae5c3e6aa160001bab366ab7e64953e20a296afd9703db84ea4ec5e9",
+          "time": "2026-12-15T10:29:09Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-linux-amd64"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-linux-amd64"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "linux",
           "arch": "amd64",
-          "filename": "CharaBuddy-1.0.0-linux-amd64.AppImage",
-          "size": 29148352,
-          "checksum": "cff39c99932295f28c05df9e1c59f3f5e92ff038d498c4c6993119de744ac733",
-          "time": "2026-12-09T02:39:53Z",
+          "filename": "CharaBuddy-1.0.5-linux-amd64.AppImage",
+          "size": 29156544,
+          "checksum": "5c41e324969df3e723d27f24f9ffc29282e19d6d609061e6577e48736a590dda",
+          "time": "2026-12-15T10:29:09Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-linux-amd64.AppImage"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-linux-amd64.AppImage"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "macos",
           "arch": "amd64",
-          "filename": "CharaBuddy-1.0.0-macos-amd64.app",
-          "size": 46067200,
-          "checksum": "a2183228985778f60f26d34fe5501cd87ad02c0342fbb570146fd5489ad33d88",
-          "time": "2026-12-09T02:41:15Z",
+          "filename": "CharaBuddy-1.0.5-macos-amd64.app",
+          "size": 46075392,
+          "checksum": "a9d167e44c53fc53b71551454962b1d1ad5cf8329a44902b3de16bb67deb8bc2",
+          "time": "2026-12-15T10:32:33Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-macos-amd64.app"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-macos-amd64.app"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "macos",
           "arch": "amd64",
-          "filename": "CharaBuddy-1.0.0-macos-amd64.dmg",
-          "size": 46382735,
-          "checksum": "bcd34161807ce938c88fe8560e9b13420adda02b92c99e0c96b3383ca7a0dc35",
-          "time": "2026-12-09T02:41:15Z",
+          "filename": "CharaBuddy-1.0.5-macos-amd64.dmg",
+          "size": 46390927,
+          "checksum": "7d4463994251a1dd6443529f3bd20b72e7b53f43c64050803dd9a8f52185d843",
+          "time": "2026-12-15T10:32:33Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-macos-amd64.dmg"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-macos-amd64.dmg"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "macos",
           "arch": "arm64",
-          "filename": "CharaBuddy-1.0.0-macos-arm64.app",
+          "filename": "CharaBuddy-1.0.5-macos-arm64.app",
           "size": 44820480,
-          "checksum": "3a044898eed12548f9953c1ffa7395d98936db5889534ee0a884c0fc140ea400",
-          "time": "2026-12-09T02:38:32Z",
+          "checksum": "6243cef4fad70932ac9f57427d3fc6524b477348b7930a80d7114f86e3406cf2",
+          "time": "2026-12-15T10:28:32Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-macos-arm64.app"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-macos-arm64.app"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "macos",
           "arch": "arm64",
-          "filename": "CharaBuddy-1.0.0-macos-arm64.dmg",
+          "filename": "CharaBuddy-1.0.5-macos-arm64.dmg",
           "size": 45084005,
-          "checksum": "79849c4427074a0b29aa5ed0cb39848fc4832f7958e72c28e5f219c86627ce1f",
-          "time": "2026-12-09T02:38:32Z",
+          "checksum": "1b8879d55ae74bf5af8915a90cdb71e4129535f6275ebdd17ad3acd1171fb6b5",
+          "time": "2026-12-15T10:28:32Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-macos-arm64.dmg"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-macos-arm64.dmg"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "windows",
           "arch": "amd64",
-          "filename": "CharaBuddy-1.0.0-windows-amd64-setup.exe",
-          "size": 29023078,
-          "checksum": "ca56df2b05d81ea6bc5fc70df6bd127002121f065e7436d682f0d7f4baa72b0b",
-          "time": "2026-12-09T02:41:36Z",
+          "filename": "CharaBuddy-1.0.5-windows-amd64-setup.exe",
+          "size": 29025796,
+          "checksum": "1be0d189d5547833cdb1a006e7d89defd489266eec1cdeb83c85797132514205",
+          "time": "2026-12-15T10:31:10Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-windows-amd64-setup.exe"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-windows-amd64-setup.exe"
           ]
         },
         {
-          "version": "1.0.0",
+          "version": "1.0.5",
           "platform": "windows",
           "arch": "amd64",
-          "filename": "CharaBuddy-1.0.0-windows-amd64.exe",
-          "size": 45288960,
-          "checksum": "2f6e506e8b206c7497e57f06dae412f327c0ba306301572ee4a22e50aa81d41b",
-          "time": "2026-12-09T02:41:36Z",
+          "filename": "CharaBuddy-1.0.5-windows-amd64.exe",
+          "size": 45298688,
+          "checksum": "414cda0ab9b1cd71a6d89b02eaa856988bf57a8ab7216afd86684b4fb9357ca1",
+          "time": "2026-12-15T10:31:10Z",
           "download_urls": [
-            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.0/CharaBuddy-1.0.0-windows-amd64.exe"
+            "https://github.com/charaorigin/charabuddy-public/releases/download/v1.0.5/CharaBuddy-1.0.5-windows-amd64.exe"
           ]
         }
       ],
@@ -109,8 +109,8 @@
       "force_update": false
     }
   },
-  "latest": "1.0.0",
-  "update_time": "2026-12-09T02:46:26Z",
+  "latest": "1.0.5",
+  "update_time": "2026-12-15T10:37:59Z",
   "update_check_urls": [
     "https://raw.githubusercontent.com/charaorigin/charabuddy-public/main/versions.json"
   ]
